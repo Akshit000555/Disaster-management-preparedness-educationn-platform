@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Case Study: Flood Disaster</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+       *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Segoe UI", Georgia, serif;
+line-height:1.8;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:#222;
+padding:40px 60px;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(135deg,#001f3f,#003366);
+color:white;
+border-radius:14px;
+box-shadow:0 10px 35px rgba(0,0,0,0.35);
+margin-bottom:40px;
+}
+
+header h1{
+font-size:42px;
+letter-spacing:1px;
+margin-bottom:10px;
+}
+
+header p{
+opacity:0.9;
+font-size:18px;
+color: white;
+}
+
+/* SECTIONS */
+
+section{
+background:rgba(255,255,255,0.95);
+padding:45px 60px;
+margin-bottom:30px;
+border-radius:14px;
+box-shadow:0 12px 30px rgba(0,0,0,0.25);
+backdrop-filter:blur(6px);
+transition:0.3s;
+}
+
+section:hover{
+transform:translateY(-4px);
+box-shadow:0 18px 40px rgba(0,0,0,0.35);
+}
+
+/* HEADINGS */
+
+h2{
+color:#00264d;
+margin-bottom:15px;
+border-left:6px solid #0073e6;
+padding-left:12px;
+font-size:28px;
+}
+
+h3{
+color:#004080;
+margin-top:20px;
+margin-bottom:8px;
+font-size:22px;
+}
+
+h4{
+color:#145da0;
+}
+
+/* TEXT */
+
+p{
+margin-top:8px;
+color:#333;
+}
+
+/* LIST */
+
+ul{
+margin-left:25px;
+margin-top:10px;
+}
+
+ul li{
+margin-bottom:8px;
+}
+
+/* VIDEO */
+
+.video-container{
+position:relative;
+width:70%;
+padding-bottom:39.37%;
+height:0;
+margin:30px auto;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.video-container iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
+
+/* BUTTON */
+
+.button{
+margin-top:40px;
+background:linear-gradient(135deg,#ff5722,#ff784e);
+color:white;
+border:none;
+padding:14px 36px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+display:block;
+margin-left:auto;
+margin-right:auto;
+transition:0.3s;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+.button:hover{
+transform:scale(1.08);
+box-shadow:0 12px 30px rgba(0,0,0,0.45);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+margin-top:40px;
+background:linear-gradient(135deg,#001f3f,#003366);
+color:white;
+border-radius:12px;
+font-size:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+footer p {
+    color: white;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌊  Case Study on Floods</h1>
+    <p>Scientific, Environmental & Disaster Management Perspective</p>
+</header>
+
+<section>
+    <h2>1. Conceptual & Scientific Introduction</h2>
+    <p>
+        Flood is a complex hydrological hazard that occurs when water inundates land 
+        that is normally dry. Scientifically, floods are linked with the hydrological 
+        cycle, watershed behavior, atmospheric processes, and land-use characteristics.
+    </p>
+    <p>
+        Flood events are not merely excessive rainfall incidents; they represent an 
+        imbalance between water input (precipitation, snowmelt, dam release) and water 
+        output (evaporation, infiltration, drainage capacity). When runoff exceeds the 
+        carrying capacity of river channels or urban drainage systems, inundation occurs.
+    </p>
+</section>
+
+<section>
+    <h2>2. Hydrological Mechanism of Flood Formation</h2>
+
+    <h3>Watershed & Drainage Basin Concept</h3>
+    <p>
+        A watershed is a land area where all precipitation collects and drains into a 
+        common outlet such as a river. The topography, vegetation cover, and soil 
+        permeability determine how much water infiltrates and how much becomes surface runoff.
+    </p>
+
+    <h3>Surface Runoff Theory</h3>
+    <p>
+        When rainfall intensity exceeds soil infiltration capacity, excess water flows 
+        over the surface. This rapid accumulation increases river discharge and 
+        contributes to flooding.
+    </p>
+
+    <h3>Role of Soil Saturation</h3>
+    <p>
+        During prolonged rainfall, soil pores become fully saturated. Once saturation 
+        occurs, additional rainfall directly contributes to runoff, significantly 
+        increasing flood risk.
+    </p>
+</section>
+
+<section>
+    <h2>3. Climate Change and Flood Intensification</h2>
+    <p>
+        Climate change has significantly altered precipitation patterns worldwide. 
+        Warmer air holds more moisture, leading to intense rainfall events. Additionally, 
+        glacier melting in the Himalayan region increases river discharge during summer months.
+    </p>
+    <p>
+        Rising sea levels further increase the risk of coastal flooding, particularly 
+        in delta regions. Extreme weather events, including cyclones and cloudbursts, 
+        have become more frequent due to atmospheric instability.
+    </p>
+</section>
+
+<section>
+    <h2>4. 2013 Uttarakhand Flood</h2>
+
+    <p><strong>Date:</strong> June 2013</p>
+    <p><strong>Region:</strong> Kedarnath, Uttarakhand, India</p>
+
+    <p>
+        The 2013 Uttarakhand disaster is considered one of the worst flash flood 
+        events in Indian history. Triggered by cloudbursts and glacial lake outburst, 
+        massive water discharge from Chorabari Tal overwhelmed the Mandakini River.
+    </p>
+
+    <p>
+        The Himalayan terrain is geologically young and fragile. Unregulated tourism, 
+        deforestation, and construction along riverbanks increased vulnerability. 
+        Landslides further amplified destruction by blocking roads and rescue routes.
+    </p>
+
+    <h3>Uttarakhand Flood Ground Footage</h3>
+
+    <div class="video-container">
+        <iframe 
+            src="https://www.youtube.com/embed/SlEslAcRVNE"
+            title="Uttarakhand Flood Documentary"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <ul>
+        <li>Estimated 5,000+ fatalities</li>
+        <li>Thousands missing</li>
+        <li>Severe ecological damage</li>
+        <li>Collapse of bridges and highways</li>
+    </ul>
+
+    <h3>Lessons Learned</h3>
+    <p>
+        This disaster emphasized the need for sustainable mountain development, 
+        strict environmental regulation, and real-time weather monitoring systems.
+    </p>
+</section>
+
+<section>
+    <h2>5. 2018 Kerala Flood</h2>
+
+    <p><strong>Date:</strong> August 2018</p>
+    <p><strong>Region:</strong> Kerala, India</p>
+
+    <p>
+        The 2018 Kerala flood resulted from unprecedented monsoon rainfall, recording 
+        nearly 2.3 times the normal precipitation in certain districts. Simultaneous 
+        release of water from multiple reservoirs intensified downstream flooding.
+    </p>
+
+    <p>
+        Nearly the entire state was affected. However, coordinated community response, 
+        naval rescue operations, and technological monitoring reduced potential casualties.
+    </p>
+    <h3>Kerala Flood Visual Footage</h3>
+
+<div class="video-container">
+    <iframe 
+        src="https://www.youtube.com/embed/yTZ_1Hqlnm4"
+        title="Kerala Flood Short Video"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    <ul>
+        <li>480+ deaths</li>
+        <li>1 million displaced</li>
+        <li>₹30,000+ crore economic loss</li>
+        <li>Major agricultural damage</li>
+    </ul>
+</section>
+
+<section>
+    <h2>6. Multidimensional Impacts of Floods</h2>
+
+    <h3>Environmental Impacts</h3>
+    <ul>
+        <li>Soil erosion and land degradation</li>
+        <li>Water contamination</li>
+        <li>Loss of biodiversity</li>
+    </ul>
+
+    <h3>Economic Impacts</h3>
+    <ul>
+        <li>Damage to infrastructure</li>
+        <li>Industrial and agricultural losses</li>
+        <li>High rehabilitation cost</li>
+    </ul>
+
+    <h3>Social & Health Impacts</h3>
+    <ul>
+        <li>Displacement of communities</li>
+        <li>Spread of diseases like cholera and dengue</li>
+        <li>Psychological trauma</li>
+    </ul>
+</section>
+
+<section>
+    <h2>7. Flood Risk Reduction & Mitigation Strategies</h2>
+
+    <h3>Structural Measures</h3>
+    <ul>
+        <li>Construction of dams and levees</li>
+        <li>River channel modification</li>
+        <li>Urban drainage modernization</li>
+    </ul>
+
+    <h3>Non-Structural Measures</h3>
+    <ul>
+        <li>Floodplain zoning laws</li>
+        <li>Early warning systems</li>
+        <li>Community awareness campaigns</li>
+        <li>Climate adaptation policies</li>
+    </ul>
+
+    <h3>Technological Integration</h3>
+    <p>
+        Modern disaster management utilizes GIS mapping, satellite rainfall estimation, 
+        real-time hydrological modeling, and AI-based flood forecasting systems to 
+        minimize loss.
+    </p>
+</section>
+
+<section>
+    <h2>8. Institutional Preparedness</h2>
+
+    <h3>In Schools</h3>
+    <ul>
+        <li>Emergency evacuation plans</li>
+        <li>Higher-floor shelter zones</li>
+        <li>Mock drills and awareness training</li>
+    </ul>
+
+    <h3>In Hospitals</h3>
+    <ul>
+        <li>Backup generators</li>
+        <li>Relocation of critical patients</li>
+        <li>Protection of medical infrastructure</li>
+    </ul>
+
+    <h3>In Urban Residential Areas</h3>
+    <ul>
+        <li>Elevated construction design</li>
+        <li>Emergency kits</li>
+        <li>Community disaster response teams</li>
+    </ul>
+</section>
+
+<section>
+    <h2>9. Conclusion</h2>
+    <p>
+        Floods are natural hydrological phenomena, but their increasing severity is 
+        strongly influenced by climate change and unsustainable development practices. 
+        Effective flood management requires scientific planning, ecological conservation, 
+        resilient infrastructure, and proactive governance.
+    </p>
+    <p>
+        Sustainable water resource management and climate-resilient urban planning are 
+        essential to reduce future flood risks and ensure long-term societal stability.
+    </p>
+    <button class="button" onclick="location.href='case_study_fire.html'">Next Module</button>
+</section>
+
+<footer>
+    <p>Advanced Flood Case Study | Prepared for Educational & Hackathon Presentation</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Certificate</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  background:#dcdcdc;
+  font-family: "Poppins", sans-serif;
+}
+
+/* INPUT */
+.input-box{
+  text-align:center;
+  margin-top:20px;
+}
+
+.input-box input{
+  padding:10px;
+  font-size:16px;
+  width:250px;
+}
+
+.input-box button{
+  padding:10px 20px;
+  font-size:16px;
+  background:#0b3d91;
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* CERTIFICATE */
+.certificate{
+  width:1000px;
+  height:750px;
+  margin:40px auto;
+  background:linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)),
+             url('https://www.transparenttextures.com/patterns/cream-paper.png');
+  border:12px solid #0b3d91;
+  box-shadow:0 0 25px rgba(0,0,0,0.2);
+  padding:40px;
+  text-align:center;
+  position:relative;
+  overflow:hidden; /* 🔥 FIX */
+}
+
+/* INNER BORDER */
+.certificate::before{
+  content:"";
+  position:absolute;
+  top:15px;
+  left:15px;
+  right:15px;
+  bottom:15px;
+  border:2px solid #d4af37;
+}
+
+/* LOGO */
+.logo{
+  width:110px;
+  position:absolute;
+  top:20px;
+  left:30px;
+}
+
+/* HEADING */
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:70px;
+  color:#0b3d91;
+  margin-top:90px;
+}
+
+/* TEXT */
+.sub{
+  font-size:28px;
+}
+
+.name{
+  font-size:42px;
+  color:#c0392b;
+  margin:20px 0;
+  font-weight:bold;
+  text-decoration:underline;
+}
+
+.text{
+  font-size:22px;
+}
+
+.small{
+  margin-top:15px;
+  font-size:18px;
+}
+
+.footer{
+  position:absolute;
+  bottom:60px;
+  left:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  padding:0 60px;
+  font-size:18px;
+  box-sizing:border-box;   /* 🔥 MAIN FIX */
+}
+
+/* SIGNATURE */
+.sign{
+  text-align:center;
+  max-width:180px;
+}
+
+.sign img{
+  max-width:200px;
+  height:auto;
+  display:block;
+  margin:0 auto 5px;
+}
+
+/* LINE */
+.line{
+  width:130px;
+  border-top:1px solid black;
+  margin:5px auto;
+}
+
+/* DATE */
+.date-box{
+  text-align:center;
+  max-width:120px;
+}
+
+/* BUTTON */
+.download-btn{
+  display:block;
+  margin:20px auto;
+  padding:10px 25px;
+  font-size:16px;
+  background:#0b3d91;
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* STAMP */
+.stamp{
+  position:absolute;
+  bottom:120px;   
+  right:90px;     
+  width:130px;
+  opacity:0.85;
+  transform:rotate(-15deg);
+}
+
+.watermark{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  width:400px;
+  opacity:0.05;
+  z-index:0;
+}
+
+/* ANIMATION */
+.certificate{
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:scale(0.95);
+  }
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="input-box">
+  <input type="text" id="inputName" placeholder="Enter Student Name">
+  <button onclick="setName()">Generate Certificate</button>
+</div>
+
+<div id="certificate" class="certificate">
+
+  <img src="disaster_logo.png" class="logo">
+  <img src="watermark.png" class="watermark">
+
+  <h1>Certificate of Completion</h1>
+
+  <p class="sub">This is proudly presented to</p>
+
+  <div class="name username">Student Name</div>
+
+  <p class="text">
+    For successfully completing the<br>
+    <b>Disaster Management Training Program</b><br>
+    and passing the final assessment.
+  </p>
+
+  <p class="small">
+    Certified to: <span class="username">Student Name</span>
+  </p>
+
+  <!-- FIXED FOOTER -->
+  <div class="footer">
+    <div class="sign">
+      <img src="signature_logo.png">
+      <div class="line"></div>
+      <div>Authorized Signatory</div>
+    </div>
+
+    <div class="date-box">
+      <span id="date"></span>
+      <div>Date</div>
+    </div>
+  </div>
+
+  <img src="" class="stamp">
+
+</div>
+
+<button class="download-btn" onclick="downloadPDF()">Download Certificate (PDF)</button>
+
+<script>
+function setName(){
+  const name = document.getElementById("inputName").value.trim();
+
+  if(name){
+    document.querySelectorAll(".username").forEach(el=>{
+      el.innerText = name;
+    });
+  } else {
+    alert("Please enter name");
+  }
+}
+
+document.getElementById("date").innerText =
+  new Date().toLocaleDateString();
+
+/* PDF FIX */
+function downloadPDF(){
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF("landscape","px",[1000,750]);
+
+  doc.html(document.getElementById("certificate"),{
+    callback:function(pdf){
+      pdf.save("certificate.pdf");
+    }
+  });
+}
+</script>
+
+</body>
+</html>

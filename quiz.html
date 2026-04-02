@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Natural Disasters Quiz</title>
+    <script src="java.js" defer></script>
+    <style>
+        body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #0d47a1;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+/* Form Container */
+form {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Question Block */
+form div {
+    margin-bottom: 15px;
+    padding: 10px 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+form div:hover {
+    background-color: #f5f9ff;
+}
+
+/* Question text */
+p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Radio Buttons spacing */
+input[type="radio"] {
+    margin-right: 8px;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* Labels */
+label {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+label:hover {
+    color: #0d47a1;
+}
+
+/* Horizontal line */
+hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+}
+
+/* Buttons */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #2196f3, #0d47a1);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Submission Section */
+.submission {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Score Display */
+#score {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d47a1;
+}
+
+/* Certificate Button */
+.button {
+    display: block;
+    margin: 20px auto;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    form {
+        width: 95%;
+        padding: 20px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+}
+    </style>
+</head>
+
+
+<body>
+
+    <h1 align="center">Natural Disasters Comprehensive Quiz</h1>
+
+    <form id="disasterQuiz">
+        <div>
+            <p><strong>1. What is the primary cause of most earthquakes?</strong></p>
+            <input type="radio" id="q1a" name="q1" value="A">
+            <label for="q1a">A) The movement of tectonic plates along fault lines</label><br>
+            <input type="radio" id="q1b" name="q1" value="B">
+            <label for="q1b">B) Extremely high atmospheric pressure</label><br>
+            <input type="radio" id="q1c" name="q1" value="C">
+            <label for="q1c">C) The gravitational pull of the moon</label><br>
+            <input type="radio" id="q1d" name="q1" value="D">
+            <label for="q1d">D) Large-scale deforestation</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>2. Which of these is a major factor that contributes to the occurrence of a landslide?</strong>
+            </p>
+            <input type="radio" id="q2a" name="q2" value="A">
+            <label for="q2a">A) Low humidity levels</label><br>
+            <input type="radio" id="q2b" name="q2" value="B">
+            <label for="q2b">B) Saturation of slope material by heavy rainfall</label><br>
+            <input type="radio" id="q2c" name="q2" value="C">
+            <label for="q2c">C) Increased oxygen levels in the soil</label><br>
+            <input type="radio" id="q2d" name="q2" value="D">
+            <label for="q2d">D) The cooling of volcanic magma</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>3. What is the most common cause of a tsunami?</strong></p>
+            <input type="radio" id="q3a" name="q3" value="A">
+            <label for="q3a">A) Undersea earthquakes that displace water</label><br>
+            <input type="radio" id="q3b" name="q3" value="B">
+            <label for="q3b">B) Strong winds from tropical cyclones</label><br>
+            <input type="radio" id="q3c" name="q3" value="C">
+            <label for="q3c">C) The natural cycle of high and low tides</label><br>
+            <input type="radio" id="q3d" name="q3" value="D">
+            <label for="q3d">D) Underwater volcanic steam release</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>4. In fire safety, what are the three elements of the "Fire Triangle"?</strong></p>
+            <input type="radio" id="q4a" name="q4" value="A">
+            <label for="q4a">A) Fuel, Heat, and Oxygen</label><br>
+            <input type="radio" id="q4b" name="q4" value="B">
+            <label for="q4b">B) Wood, Spark, and Nitrogen</label><br>
+            <input type="radio" id="q4c" name="q4" value="C">
+            <label for="q4c">C) Smoke, Flame, and Ash</label><br>
+            <input type="radio" id="q4d" name="q4" value="D">
+            <label for="q4d">D) Carbon, Hydrogen, and Pressure</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>5. What is a "Flash Flood"?</strong></p>
+            <input type="radio" id="q5a" name="q5" value="A">
+            <label for="q5a">A) Flooding that occurs only during daylight</label><br>
+            <input type="radio" id="q5b" name="q5" value="B">
+            <label for="q5b">B) A flood caused by a broken water main</label><br>
+            <input type="radio" id="q5c" name="q5" value="C">
+            <label for="q5c">C) Rapid flooding of low-lying areas in less than six hours</label><br>
+            <input type="radio" id="q5d" name="q5" value="D">
+            <label for="q5d">D) A flood that lasts for only a few seconds</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>6. The "Richter Scale" is used to measure which aspect of an earthquake?</strong></p>
+            <input type="radio" id="q6a" name="q6" value="A">
+            <label for="q6a">A) The duration of the shaking</label><br>
+            <input type="radio" id="q6b" name="q6" value="B">
+            <label for="q6b">B) The total cost of damage</label><br>
+            <input type="radio" id="q6c" name="q6" value="C">
+            <label for="q6c">C) The magnitude or energy released</label><br>
+            <input type="radio" id="q6d" name="q6" value="D">
+            <label for="q6d">D) The distance the fault moved</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>7. Which of these is a sign that a tsunami might be approaching the shore?</strong></p>
+            <input type="radio" id="q7a" name="q7" value="A">
+            <label for="q7a">A) A rapid withdrawal of ocean water exposing the seafloor</label><br>
+            <input type="radio" id="q7b" name="q7" value="B">
+            <label for="q7b">B) A sudden increase in air temperature</label><br>
+            <input type="radio" id="q7c" name="q7" value="C">
+            <label for="q7c">C) The sky turning a greenish-yellow color</label><br>
+            <input type="radio" id="q7d" name="q7" value="D">
+            <label for="q7d">D) Birds flying toward the ocean</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>8. What should you do if your clothes catch fire?</strong></p>
+            <input type="radio" id="q8a" name="q8" value="A">
+            <label for="q8a">A) Run as fast as you can</label><br>
+            <input type="radio" id="q8b" name="q8" value="B">
+            <label for="q8b">B) Stop, Drop, and Roll</label><br>
+            <input type="radio" id="q8c" name="q8" value="C">
+            <label for="q8c">C) Stand still and call for help</label><br>
+            <input type="radio" id="q8d" name="q8" value="D">
+            <label for="q8d">D) Fan the flames with a towel</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>9. Which type of landslide is fast-moving soil and water mixed together?</strong></p>
+            <input type="radio" id="q9a" name="q9" value="A">
+            <label for="q9a">A) Debris flow or mudslide</label><br>
+            <input type="radio" id="q9b" name="q9" value="B">
+            <label for="q9b">B) Rockfall</label><br>
+            <input type="radio" id="q9c" name="q9" value="C">
+            <label for="q9c">C) Creep</label><br>
+            <input type="radio" id="q9d" name="q9" value="D">
+            <label for="q9d">D) Slump</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>10. Why is it dangerous to drive through floodwaters?</strong></p>
+            <input type="radio" id="q10a" name="q10" value="A">
+            <label for="q10a">A) Water can stall a car and lift it with immense force</label><br>
+            <input type="radio" id="q10b" name="q10" value="B">
+            <label for="q10b">B) The water will turn fuel into ice</label><br>
+            <input type="radio" id="q10c" name="q10" value="C">
+            <label for="q10c">C) The tires will melt</label><br>
+            <input type="radio" id="q10d" name="q10" value="D">
+            <label for="q10d">D) Cars are designed to float away safely</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>11. Which layer is broken into tectonic plates?</strong></p>
+            <input type="radio" id="q11a" name="q11" value="A">
+            <label for="q11a">A) Inner Core</label><br>
+            <input type="radio" id="q11b" name="q11" value="B">
+            <label for="q11b">B) Asthenosphere</label><br>
+            <input type="radio" id="q11c" name="q11" value="C">
+            <label for="q11c">C) Lithosphere</label><br>
+            <input type="radio" id="q11d" name="q11" value="D">
+            <label for="q11d">D) Outer Core</label>
+        </div>
+        <hr>
+        <div>
+            <p><strong>12. What is the point on the surface directly above the earthquake's start?</strong></p>
+            <input type="radio" id="q12a" name="q12" value="A">
+            <label for="q12a">A) Hypocenter</label><br>
+            <input type="radio" id="q12b" name="q12" value="B">
+            <label for="q12b">B) Epicenter</label><br>
+            <input type="radio" id="q12c" name="q12" value="C">
+            <label for="q12c">C) Fault Plane</label><br>
+            <input type="radio" id="q12d" name="q12" value="D">
+            <label for="q12d">D) Focus</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>13. What is the safest indoor action during an earthquake?</strong></p>
+            <input type="radio" id="q13a" name="q13" value="A">
+            <label for="q13a">A) Run outside immediately</label><br>
+            <input type="radio" id="q13b" name="q13" value="B">
+            <label for="q13b">B) Stand in a doorway</label><br>
+            <input type="radio" id="q13c" name="q13" value="C">
+            <label for="q13c">C) Drop, Cover, and Hold On</label><br>
+            <input type="radio" id="q13d" name="q13" value="D">
+            <label for="q13d">D) Take the elevator</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>14. What is a "Wildfire"?</strong></p>
+            <input type="radio" id="q14a" name="q14" value="A">
+            <label for="q14a">A) An unplanned fire in natural areas like forests</label><br>
+            <input type="radio" id="q14b" name="q14" value="B">
+            <label for="q14b">B) A chemical fire in a factory</label><br>
+            <input type="radio" id="q14c" name="q14" value="C">
+            <label for="q14c">C) A controlled campfire</label><br>
+            <input type="radio" id="q14d" name="q14" value="D">
+            <label for="q14d">D) Glowing volcanic gas</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>15. Which instrument records earthquake waves?</strong></p>
+            <input type="radio" id="q15a" name="q15" value="A">
+            <label for="q15a">A) Barometer</label><br>
+            <input type="radio" id="q15b" name="q15" value="B">
+            <label for="q15b">B) Seismograph</label><br>
+            <input type="radio" id="q15c" name="q15" value="C">
+            <label for="q15c">C) Anemometer</label><br>
+            <input type="radio" id="q15d" name="q15" value="D">
+            <label for="q15d">D) Hygrometer</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>16. In a landslide, what is "the toe"?</strong></p>
+            <input type="radio" id="q16a" name="q16" value="A">
+            <label for="q16a">A) The furthest downslope part of the material</label><br>
+            <input type="radio" id="q16b" name="q16" value="B">
+            <label for="q16b">B) The crack at the top of the hill</label><br>
+            <input type="radio" id="q16c" name="q16" value="C">
+            <label for="q16c">C) The trigger rock</label><br>
+            <input type="radio" id="q16d" name="q16" value="D">
+            <label for="q16d">D) The eyewitness</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>17. What does a "Flood Watch" mean?</strong></p>
+            <input type="radio" id="q17a" name="q17" value="A">
+            <label for="q17a">A) Flooding is occurring now</label><br>
+            <input type="radio" id="q17b" name="q17" value="B">
+            <label for="q17b">B) Flooding is possible, so be prepared</label><br>
+            <input type="radio" id="q17c" name="q17" value="C">
+            <label for="q17c">C) The flood has already finished</label><br>
+            <input type="radio" id="q17d" name="q17" value="D">
+            <label for="q17d">D) It only applies to daylight hours</label>
+        </div>
+        <hr>
+        <div>
+            <p><strong>18. A tsunami wave in the deep ocean is usually:</strong></p>
+            <input type="radio" id="q18a" name="q18" value="A">
+            <label for="q18a">A) A 100-foot tall wall of water</label><br>
+            <input type="radio" id="q18b" name="q18" value="B">
+            <label for="q18b">B) Stationary</label><br>
+            <input type="radio" id="q18c" name="q18" value="C">
+            <label for="q18c">C) Very low in height but moving extremely fast</label><br>
+            <input type="radio" id="q18d" name="q18" value="D">
+            <label for="q18d">D) Easily spotted by all ships</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>19. Why are forest fires sometimes beneficial?</strong></p>
+            <input type="radio" id="q19a" name="q19" value="A">
+            <label for="q19a">A) They turn soil into glass</label><br>
+            <input type="radio" id="q19b" name="q19" value="B">
+            <label for="q19b">B) They clear dead brush and help seeds germinate</label><br>
+            <input type="radio" id="q19c" name="q19" value="C">
+            <label for="q19c">C) They increase CO2 for permanent predators</label><br>
+            <input type="radio" id="q19d" name="q19" value="D">
+            <label for="q19d">D) They prevent rain</label>
+        </div>
+        <hr>
+
+        <div>
+            <p><strong>20. What is "Liquefaction"?</strong></p>
+            <input type="radio" id="q20a" name="q20" value="A">
+            <label for="q20a">A) When solid soil behaves like a liquid due to shaking</label><br>
+            <input type="radio" id="q20b" name="q20" value="B">
+            <label for="q20b">B) When rocks melt into lava</label><br>
+            <input type="radio" id="q20c" name="q20" value="C">
+            <label for="q20c">C) When glass turns into liquid</label><br>
+            <input type="radio" id="q20d" name="q20" value="D">
+            <label for="q20d">D) When a tsunami evaporates</label>
+        </div>
+
+        <br>
+        <div class="submission">
+            <button type="button" onclick="submitanswer(event)">Submit Answer</button>
+            <button type="button" onclick="restartQuiz()">Restart</button>
+            <span id="score">Result</span>
+        </div>
+        
+
+<p id="result"></p>
+    </form>
+   <button class="button" onclick="generateCertificate()">Generate Certificate</button>
+    <script>// Global score variable
+    let finalScore = 0;
+
+function submitanswer() {
+    let score = 0;
+
+    let answers = {
+        q1: "A", q2: "B", q3: "A", q4: "A", q5: "C",
+        q6: "C", q7: "A", q8: "B", q9: "A", q10: "A",
+        q11: "C", q12: "B", q13: "C", q14: "A", q15: "B",
+        q16: "A", q17: "B", q18: "C", q19: "B", q20: "A"
+    };
+
+    for (let q in answers) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+
+    finalScore = score;
+
+    document.getElementById("score").innerText = "Score: " + score + "/20";
+}
+
+
+// Restart
+function restartQuiz() {
+    document.querySelectorAll('input[type="radio"]').forEach(radio => {
+        radio.checked = false;
+    });
+
+    document.getElementById("score").innerText = "Result";
+    document.getElementById("result").innerText = "";
+    finalScore = 0;
+}
+
+
+// Certificate
+function generateCertificate() {
+    if (finalScore >= 12) {
+        window.location.href = "certificate.html";
+    } else {
+        document.getElementById("result").innerText =
+            "❌ You need minimum 12/20 to generate certificate!";
+    }
+}
+    </script>
+</body>
+
+</html>
